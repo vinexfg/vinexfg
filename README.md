@@ -28,13 +28,15 @@
   <tr>
     <td width="54%" valign="top">
 
-<p>Desenvolvo aplicações web <b>do banco de dados à interface</b>. Gosto de entregar coisas que dá para abrir e testar — um painel que restaura backups e aponta registros ausentes, um sistema de pedidos com atualização em tempo real.</p>
+<p>Desenvolvo aplicações web <b>do banco de dados à interface</b>. Gosto de entregar coisas que dá para abrir e testar — um painel que restaura backups e aponta registros ausentes, um sistema de pedidos que atualiza sozinho na tela.</p>
 
-<p>Trabalho com <b>Node.js e Express</b> no back-end, <b>PostgreSQL</b> como banco e <b>React</b> na interface, com arquitetura em camadas, testes automatizados e CI/CD.</p>
-
-<p>🎓 Engenharia de Software (Estácio) · Técnico em ADS (SENAC)<br/>
-📚 Lendo: Arquitetura Limpa, DDD e Observabilidade<br/>
-💬 Aberto a oportunidades, freelas e colaborações</p>
+<ul>
+  <li>🎓 <b>Engenharia de Software</b> (Estácio) · Técnico em <b>ADS</b> (SENAC)</li>
+  <li>🧱 Back-end em camadas, testes automatizados e deploy via CI/CD</li>
+  <li>🔐 Autenticação JWT e políticas de acesso por perfil no banco</li>
+  <li>📚 Lendo: <i>Arquitetura Limpa</i>, <i>DDD</i> e <i>Observabilidade</i></li>
+  <li>🟢 Aberto a oportunidades, freelas e colaborações</li>
+</ul>
 
     </td>
     <td width="46%" valign="top">
@@ -64,14 +66,20 @@ developer = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔔 <a href="https://github.com/Rodrygo88/cantina_go">CantinaGO</a></h3>
+      <a href="https://github.com/Rodrygo88/cantina_go">
+        <img width="100%" src="https://vinexfg.github.io/assets/cantinago-cardapio.webp" alt="Tela de cardápio do CantinaGO" />
+      </a>
+      <h3>🔔 CantinaGO</h3>
       <p>Sistema de pedidos para cantinas escolares, feito em equipe.<br/>
       <b>+30,2%</b> na velocidade de atendimento.<br/>
       Notificações em tempo real com SSE e suíte de testes com Vitest.</p>
       <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>SSE</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🦷 <a href="https://github.com/vinexfg/fabs">DenteFácil</a></h3>
+      <a href="https://github.com/vinexfg/fabs">
+        <img width="100%" src="https://vinexfg.github.io/assets/dentefacil-gestao.webp" alt="Painel de gestão do DenteFácil" />
+      </a>
+      <h3>🦷 DenteFácil</h3>
       <p>Gestão para clínica odontológica, do cadastro de pacientes ao relatório.<br/>
       Autenticação JWT, controle de acesso por perfil e geração de relatórios.</p>
       <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>JWT</code></p>
@@ -79,22 +87,32 @@ developer = {
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img width="100%" src="https://vinexfg.github.io/assets/backup-restore-checker-painel.webp" alt="Painel de execução do Backup Restore Checker" />
       <h3>🗄️ Backup Restore Checker</h3>
       <p>Restaura backups do PostgreSQL em um ambiente isolado e compara os registros para apontar o que ficou faltando.<br/>
       O painel mostra o andamento e a duração de cada etapa; o fluxo roda no GitHub Actions.</p>
       <p><code>PostgreSQL</code> <code>Node.js</code> <code>PowerShell</code> <code>React</code> <code>TypeScript</code></p>
     </td>
     <td width="50%" valign="top">
+      <img width="100%" src="https://vinexfg.github.io/assets/machine-airsoft-estoque.webp" alt="Tela de estoque do Machine Airsoft" />
       <h3>🎯 Machine Airsoft</h3>
       <p>Gestão de equipamentos, compras, estoque e manutenção para um cliente.<br/>
       Versão nuvem com Supabase (auth + RLS por operador) e piloto desktop em Electron com PostgreSQL embarcado.</p>
       <p><code>Node.js</code> <code>Supabase</code> <code>RLS</code> <code>Electron</code> <code>Vite</code></p>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td width="100%" colspan="2" valign="top">
-      <h3>📚 <a href="https://github.com/vinexfg/BIBLIOTECA_FLOCA">Biblioteca Floca</a></h3>
-      <p>Aplicativo desktop para registrar e acompanhar empréstimos de um acervo, com busca e controle de devoluções.</p>
+    <td width="34%" valign="top">
+      <a href="https://github.com/vinexfg/BIBLIOTECA_FLOCA">
+        <img width="100%" src="https://vinexfg.github.io/assets/biblioteca-floca-emprestimos.webp" alt="Tela de empréstimos da Biblioteca Floca" />
+      </a>
+    </td>
+    <td width="66%" valign="top">
+      <h3>📚 Biblioteca Floca</h3>
+      <p>Aplicativo desktop para registrar e acompanhar empréstimos de um acervo, com busca por título e controle de devoluções em atraso.</p>
       <p><code>Python</code> <code>Tkinter</code></p>
     </td>
   </tr>
@@ -110,45 +128,19 @@ developer = {
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Front-end**
+<div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-</p>
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,nodejs,express,python,cs,dotnet,postgres,supabase,mysql,git,github,githubactions&theme=dark&perline=8" alt="JavaScript, TypeScript, React, Vite, Node.js, Express, Python, C#, .NET, PostgreSQL, Supabase, MySQL, Git, GitHub e GitHub Actions" />
 
-**Back-end**
+<br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-6840A3?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-</p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 
-**Banco de dados e análise**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-</p>
-
-**Ferramentas**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+</div>
 
 ---
 
