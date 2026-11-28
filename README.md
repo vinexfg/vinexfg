@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:00D4AA,100:0E100F&text=Vinicius%20Almeida&fontSize=52&fontColor=ffffff&desc=Desenvolvedor%20Full%20Stack%20%C2%B7%20Node.js%20%7C%20React%20%7C%20PostgreSQL&descSize=16&descAlign=50&descAlignY=70&animation=fadeIn" alt="Vinicius Almeida — Desenvolvedor Full Stack" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:00D4AA,100:0E100F&text=Vinicius%20Almeida&fontSize=52&fontColor=ffffff&desc=Desenvolvedor%20Full%20Stack%20%C2%B7%20Node.js%20%7C%20React%20%7C%20PostgreSQL&descSize=18&descAlign=50&descAlignY=70&animation=fadeIn" alt="Vinicius Almeida — Desenvolvedor Full Stack" />
 
 <a href="https://vinexfg.github.io/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4AA&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Vinicius!;Full+Stack+%7C+Node.js+%2B+React;PostgreSQL+%2B+Supabase;C%23+%7C+ASP.NET+Core+%7C+Python" alt="Olá, eu sou o Vinicius, desenvolvedor Full Stack" />
@@ -38,6 +38,7 @@
     </td>
     <td width="46%" valign="top">
       <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vinexfg&theme=tokyonight" alt="Linguagens mais usadas nos repositórios" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vinexfg&theme=tokyonight" alt="Linguagem com mais commits" />
     </td>
   </tr>
 </table>
@@ -71,6 +72,15 @@ developer = {
       <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>SSE</code></p>
     </td>
     <td width="50%" valign="top">
+      <img width="100%" src="https://vinexfg.github.io/assets/backup-restore-checker-painel.webp" alt="Painel de execução do Backup Restore Checker" />
+      <h3>🗄️ Backup Restore Checker</h3>
+      <p>Restaura backups do PostgreSQL em um ambiente isolado e compara os registros para apontar o que ficou faltando.<br/>
+      O painel mostra o andamento e a duração de cada etapa; o fluxo roda no GitHub Actions.</p>
+      <p><code>PostgreSQL</code> <code>Node.js</code> <code>PowerShell</code> <code>React</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/vinexfg/fabs">
         <img width="100%" src="https://vinexfg.github.io/assets/dentefacil-gestao.webp" alt="Painel de gestão do DenteFácil" />
       </a>
@@ -78,15 +88,6 @@ developer = {
       <p>Gestão para clínica odontológica, do cadastro de pacientes ao relatório.<br/>
       Autenticação JWT, controle de acesso por perfil e geração de relatórios.</p>
       <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>JWT</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img width="100%" src="https://vinexfg.github.io/assets/backup-restore-checker-painel.webp" alt="Painel de execução do Backup Restore Checker" />
-      <h3>🗄️ Backup Restore Checker</h3>
-      <p>Restaura backups do PostgreSQL em um ambiente isolado e compara os registros para apontar o que ficou faltando.<br/>
-      O painel mostra o andamento e a duração de cada etapa; o fluxo roda no GitHub Actions.</p>
-      <p><code>PostgreSQL</code> <code>Node.js</code> <code>PowerShell</code> <code>React</code> <code>TypeScript</code></p>
     </td>
     <td width="50%" valign="top">
       <img width="100%" src="https://vinexfg.github.io/assets/machine-airsoft-estoque.webp" alt="Tela de estoque do Machine Airsoft" />
@@ -133,7 +134,6 @@ developer = {
 <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 
 </div>
 
