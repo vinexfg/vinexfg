@@ -27,22 +27,17 @@
 <table>
   <tr>
     <td width="54%" valign="top">
-
-<p>Desenvolvo aplicações web <b>do banco de dados à interface</b>. Gosto de entregar coisas que dá para abrir e testar — um painel que restaura backups e aponta registros ausentes, um sistema de pedidos que atualiza sozinho na tela.</p>
-
-<ul>
-  <li>🎓 <b>Engenharia de Software</b> (Estácio) · Técnico em <b>ADS</b> (SENAC)</li>
-  <li>🧱 Back-end em camadas, testes automatizados e deploy via CI/CD</li>
-  <li>🔐 Autenticação JWT e políticas de acesso por perfil no banco</li>
-  <li>📚 Lendo: <i>Arquitetura Limpa</i>, <i>DDD</i> e <i>Observabilidade</i></li>
-  <li>🟢 Aberto a oportunidades, freelas e colaborações</li>
-</ul>
-
+      <p>Desenvolvo aplicações web <b>do banco de dados à interface</b>. Gosto de entregar coisas que dá para abrir e testar — um painel que restaura backups e aponta registros ausentes, um sistema de pedidos que atualiza sozinho na tela.</p>
+      <ul>
+        <li>🎓 <b>Engenharia de Software</b> (Estácio) · Técnico em <b>ADS</b> (SENAC)</li>
+        <li>🧱 Back-end em camadas, testes automatizados e deploy via CI/CD</li>
+        <li>🔐 Autenticação JWT e políticas de acesso por perfil no banco</li>
+        <li>📚 Lendo: <i>Arquitetura Limpa</i>, <i>DDD</i> e <i>Observabilidade</i></li>
+        <li>🟢 Aberto a oportunidades, freelas e colaborações</li>
+      </ul>
     </td>
     <td width="46%" valign="top">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vinexfg&theme=tokyonight" alt="Linguagens mais usadas nos repositórios" />
-
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vinexfg&theme=tokyonight" alt="Linguagens mais usadas nos repositórios" />
     </td>
   </tr>
 </table>
